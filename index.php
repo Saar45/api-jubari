@@ -6,7 +6,11 @@
  *---------------------------------------------------------------
  */
 
- header("Access-Control-Allow-Origin: *");
+header("Access-Control-Allow-Origin: https://example.com");
+header("Access-Control-Expose-Headers: Content-Length, X-JSON");
+header("Access-Control-Allow-Methods: GET, POST, PATCH, PUT, DELETE, OPTIONS");
+header("Access-Control-Allow-Credentials: true");
+header("Vary: Origin");
  header("Access-Control-Expose-Headers: Content-Length, X-JSON");
  header("Access-Control-Allow-Methods: GET, POST, PATCH, PUT, DELETE, OPTIONS");
  header("Access-Control-Allow-Headers: *");
